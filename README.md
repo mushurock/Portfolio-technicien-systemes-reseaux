@@ -1,28 +1,53 @@
-Porfolio-Technicien Systèmes et réseaux
+# Portfolio – Technicien Systèmes et Réseaux
 
-Présentation
+## Présentation
 
+En reconversion professionnelle vers les métiers des systèmes, réseaux et de la cybersécurité.
 
-En reconversion professionnelle vars les metiers des sytèmes, réseaux et de la cybersécurité.
+Je développe mes compétences à travers des laboratoires techniques personnels et des mises en situation professionnelles.
 
-Je développe mes compétences à travers des laboratoires techniques personnels et des mises en situations professionnelles. 
+## Compétences techniques
 
-Compètences techniques 
+- Windows Server 2025
+- Active Directory et gestion des utilisateurs
+- DNS et DHCP
+- GPO
+- pfSense et configuration firewall
+- Debian Linux
+- Samba et partage de fichiers
+- Zabbix et supervision
+- Sauvegarde et restauration
 
-    Windows server 2025
-    Active Directory et gestion des utilisateurs
-    DNS et DHCP
-    GPO
-    pfsense et configuration firewall 
-    Debian Linux
-    Samba et partages de fichiers
-    Zabbix et suppervision 
-    Sauvegarde et restauration 
+## Projets pratiques
 
-    Projets paratiques 
+Les laboratoires réalisés seront documentés dans ce portfolio avec des procédures, des captures d'écran, des schémas réseau et des résultats de tests.
 
-    Les laboratoires réalisés seront documentész dans ce portfolio avec des procèdures, des captures d'écran, des shèmasrèseau et des résultats de test.
+## Objectif professionnel
 
-    Objectif professionnel
+Intégrer une entreprise en tant que technicien systèmes et réseaux ou technicien support informatique afin de mettre en pratique et développer mes compétences.
 
-    Intégrer une nen treprise en tant que technicien sustèmes et réseaux ou technicine support informatique afin de mettre en pratique et développer mes coimpétences. 
+## Organisation du portfolio
+
+Ce portfolio regroupe mes travaux pratiques et mes expérimentations techniques.
+
+### Domaines étudiés
+
+- Administration Windows Server et Active Directory
+- Administration Linux et services réseau
+- Routage, VLAN et filtrage avec pfSense
+- Supervision avec Zabbix
+- Sauvegarde et restauration
+- Initiation à la cybersécurité
+
+### Documentation des laboratoires
+
+Chaque laboratoire sera présenté avec :
+
+- Le contexte et les objectifs
+- L'architecture technique
+- Les étapes de configuration
+- Les captures d'écran
+- Les tests de fonctionnement
+- Les difficultés rencontrées et leurs solutions
+
+*Portfolio en cours de construction et régulièrement mis à jour.*
